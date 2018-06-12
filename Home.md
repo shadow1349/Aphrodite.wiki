@@ -56,3 +56,5 @@ When you're using a `branching strategy` like this, its easy to just have a whol
 
 Make sure that you read over this document, and that you understand this document before starting to do this. Once you get this system down it will really start to work for you and make your team more effective. Also remember to keep an open line of communication with your team (Make sure you're always monitoring the Slack channel.) 
 
+I will almost always get Slack notifications, so if you have questions feel free to post there.
+
