@@ -50,4 +50,9 @@ Let's look at the example from above. Your team mate has his feature finished, b
 
 ## Cleaning Up - Closing Branches
 
-When you're using a `branching strategy` like this, its easy to just have a whole lot of old `branches` hanging around. When you're `merging branches`, its important that you ensure that the `branch` that is being merged into master gets closed after the merge. 
+When you're using a `branching strategy` like this, its easy to just have a whole lot of old `branches` hanging around. When you're `merging branches`, its important that you ensure that the `branch` that is being merged into master gets closed after the merge. This helps keep your repository clean and concise, and allows you to track work that has been done.
+
+## Final Remarks
+
+Make sure that you read over this document, and that you understand this document before starting to do this. Once you get this system down it will really start to work for you and make your team more effective. Also remember to keep an open line of communication with your team (Make sure you're always monitoring the Slack channel.) 
+
